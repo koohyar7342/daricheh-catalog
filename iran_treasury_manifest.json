@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "catalogRevision": 1,
-  "totalItems": 75,
+  "totalItems": 100,
   "chunkSize": 250,
   "chunks": [
     {
       "chunkId": "chunk_0001",
       "fileName": "treasury_chunks/chunk_0001.json.gz",
       "minChapterIndex": 1,
-      "maxChapterIndex": 75,
-      "itemCount": 75,
+      "maxChapterIndex": 100,
+      "itemCount": 100,
       "chunkRevision": 1,
-      "sha256": "00351e82e03d0c36225f00f6035f06c95a516c2bac969725af01f9558855d1bb"
+      "sha256": "56c00ff39bf63db4d971b682592a4c99ab39105cb77ba57559359b13eff1caf5"
     }
   ]
 }
